@@ -52,7 +52,7 @@ on:
         options:
           - generic
           - lake
-        default: "lake"
+        default: "generic"
   workflow_call:
     inputs:
       ksu_variant:
